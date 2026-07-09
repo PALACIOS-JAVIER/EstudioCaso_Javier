@@ -1,0 +1,159 @@
+{
+  "aprendiz": {
+    "nombreCompleto": "Javier Armando Palacios Samboni",
+    "programa": "Análisis y Desarrollo de Software",
+    "ficha": "3145636",
+    "correo": "JavierPalacios@misena.edu.co"
+  },
+  "ficha": {
+    "nombrePrograma": "Análisis y Desarrollo de Software",
+    "numeroFicha": "3145636",
+    "cantidadActividades": 6
+  },
+  "actividades": [
+    {
+      "id": 1,
+      "nombre": "Diseño de la arquitectura del sistema",
+      "resultadoAprendizaje": "Diseñar componentes de software con criterios de arquitectura y escalabilidad.",
+      "fechaLimite": "2026-07-12",
+      "estadoEvidencia": "En proceso",
+      "observacionesInstructor": "Ajustar el diagrama de componentes antes de la revisión final.",
+      "evidencias": [
+        {
+          "nombre": "Diagrama de arquitectura",
+          "tipo": "Producto",
+          "estadoEntrega": "Registrada",
+          "fechaRegistro": "2026-06-24"
+        },
+        {
+          "nombre": "Informe de requisitos",
+          "tipo": "Conocimiento",
+          "estadoEntrega": "Pendiente",
+          "fechaRegistro": "-"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Implementación de CRUD con React",
+      "resultadoAprendizaje": "Desarrollar interfaces de usuario funcionales para operaciones CRUD.",
+      "fechaLimite": "2026-06-30",
+      "estadoEvidencia": "Pendiente",
+      "observacionesInstructor": "Verificar validaciones de formularios y manejo de errores.",
+      "evidencias": [
+        {
+          "nombre": "Aplicación React funcional",
+          "tipo": "Producto",
+          "estadoEntrega": "Pendiente",
+          "fechaRegistro": "-"
+        },
+        {
+          "nombre": "Video demostrativo",
+          "tipo": "Desempeño",
+          "estadoEntrega": "Pendiente",
+          "fechaRegistro": "-"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Pruebas unitarias del módulo de usuarios",
+      "resultadoAprendizaje": "Validar comportamientos esperados mediante pruebas automatizadas.",
+      "fechaLimite": "2026-07-20",
+      "estadoEvidencia": "Entregada",
+      "observacionesInstructor": "Excelente estructura de pruebas y cobertura básica.",
+      "evidencias": [
+        {
+          "nombre": "Casos de prueba",
+          "tipo": "Conocimiento",
+          "estadoEntrega": "Entregada",
+          "fechaRegistro": "2026-07-02"
+        },
+        {
+          "nombre": "Reporte de resultados",
+          "tipo": "Producto",
+          "estadoEntrega": "Entregada",
+          "fechaRegistro": "2026-07-03"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Documentación del proyecto",
+      "resultadoAprendizaje": "Elaborar documentación técnica clara para el desarrollo del software.",
+      "fechaLimite": "2026-07-15",
+      "estadoEvidencia": "En proceso",
+      "observacionesInstructor": "Incluir manual de instalación y estructura de carpetas.",
+      "evidencias": [
+        {
+          "nombre": "Manual de usuario",
+          "tipo": "Producto",
+          "estadoEntrega": "En revisión",
+          "fechaRegistro": "2026-07-05"
+        },
+        {
+          "nombre": "Guía técnica",
+          "tipo": "Conocimiento",
+          "estadoEntrega": "Registrada",
+          "fechaRegistro": "2026-07-06"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Diseño de base de datos relacional",
+      "resultadoAprendizaje": "Modelar bases de datos mediante diagramas y reglas de normalización.",
+      "fechaLimite": "2026-07-22",
+      "estadoEvidencia": "Pendiente",
+      "observacionesInstructor": "Agregar relaciones y justificación de cada tabla.",
+      "evidencias": [
+        {
+          "nombre": "Modelo entidad relación",
+          "tipo": "Producto",
+          "estadoEntrega": "Pendiente",
+          "fechaRegistro": "-"
+        },
+        {
+          "nombre": "Script de creación",
+          "tipo": "Producto",
+          "estadoEntrega": "Pendiente",
+          "fechaRegistro": "-"
+        },
+        {
+          "nombre": "Video explicativo",
+          "tipo": "Desempeño",
+          "estadoEntrega": "Pendiente",
+          "fechaRegistro": "-"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Plan de pruebas del sistema",
+      "resultadoAprendizaje": "Establecer estrategias de validación y seguimiento de errores.",
+      "fechaLimite": "2026-07-28",
+      "estadoEvidencia": "Entregada",
+      "observacionesInstructor": "Buen enfoque en casos de prueba y seguimiento de incidencias.",
+      "evidencias": [
+        {
+          "nombre": "Matriz de pruebas",
+          "tipo": "Conocimiento",
+          "estadoEntrega": "Entregada",
+          "fechaRegistro": "2026-07-10"
+        },
+        {
+          "nombre": "Reporte de errores",
+          "tipo": "Producto",
+          "estadoEntrega": "Entregada",
+          "fechaRegistro": "2026-07-11"
+        },
+        {
+          "nombre": "Plan de mejora",
+          "tipo": "Producto",
+          "estadoEntrega": "Entregada",
+          "fechaRegistro": "2026-07-12"
+        }
+      ]
+    }
+  ]
+}
